@@ -1,5 +1,13 @@
 # Dusk Harbor
 
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/1556301539-dot/fishing-game-20261213/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/1556301539-dot/fishing-game-20261213/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+
+An original deep-sea dusk fishing game for the make.fun
+`best-fishing-game-20261213-1200` bounty. See the bounty:
+https://make.fun/bounty/best-fishing-game-20261213-1200
+
 A complete deep-sea fishing game set on a harbor pier at last light.
 It plays offline in a desktop browser from static files — open
 `game/index.html`, no network, no build step.
